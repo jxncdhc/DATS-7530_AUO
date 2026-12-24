@@ -24,23 +24,4 @@ By the end of this module, you will be able to:
 | 2.4 | Functions | [Functions (PDF)](slides/2.4_Functions.pdf) |
 | 2.5 | Loop Functions | [Loop Functions (PDF)](slides/2.5_Loop_Functions.pdf) |
 
-The lecture videos are in D2L. These slide numbers refer to the PDFs on this page.
-
 Slides adapted from the [Johns Hopkins R Programming course](https://github.com/DataScienceSpecialization/courses/tree/master/02_RProgramming) by Roger D. Peng and colleagues (CC BY-NC-SA). The course versions use local formatting and numbering.
-
-## Readings
-
-Read these chapters from Roger D. Peng’s *R Programming for Data Science*.
-
-- [Subsetting R Objects](https://bookdown.org/rdpeng/rprogdatascience/subsetting-r-objects.html)
-- [Control Structures](https://bookdown.org/rdpeng/rprogdatascience/control-structures.html)
-- [Functions](https://bookdown.org/rdpeng/rprogdatascience/functions.html)
-- [Loop Functions](https://bookdown.org/rdpeng/rprogdatascience/loop-functions.html)
-
-## Example Code
-
-Download the [Module 2 R example](practice/functions_and_groups.R) and run it in RStudio.
-
-## Assignment 1
-
-Find the Assignment 1 instructions and submit your work in D2L.

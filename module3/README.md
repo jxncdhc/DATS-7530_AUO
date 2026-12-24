@@ -22,22 +22,4 @@ By the end of this module, you will be able to:
 | 3.1 | Debugging | [Debugging (PDF)](slides/3.1_Debugging.pdf) |
 | 3.2 | Profiling R Code | [Profiling R Code (PDF)](slides/3.2_Profiling_R_Code.pdf) |
 
-The lecture videos are in D2L. These slide numbers refer to the PDFs on this page.
-
 Slides adapted from the [Johns Hopkins R Programming course](https://github.com/DataScienceSpecialization/courses/tree/master/02_RProgramming) by Roger D. Peng and colleagues (CC BY-NC-SA). The course versions use local formatting and numbering.
-
-## Readings
-
-Read these chapters from Roger D. Peng’s *R Programming for Data Science*.
-
-- [Managing Data Frames with the dplyr Package](https://bookdown.org/rdpeng/rprogdatascience/managing-data-frames-with-the-dplyr-package.html)
-- [Profiling R Code](https://bookdown.org/rdpeng/rprogdatascience/profiling-r-code.html)
-- [Regular Expressions](https://bookdown.org/rdpeng/rprogdatascience/regular-expressions.html)
-
-## Example Code
-
-Download the [Module 3 R example](practice/filter_and_summarize.R) and run it in RStudio.
-
-## Assignment 2
-
-Find the Assignment 2 instructions and submit your work in D2L.
