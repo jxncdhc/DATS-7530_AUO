@@ -39,15 +39,11 @@ Read these two chapters of *R Programming for Data Science* by Roger D. Peng, wh
 - [R Nuts and Bolts](https://bookdown.org/rdpeng/rprogdatascience/r-nuts-and-bolts.html)
 - [Getting Data In and Out of R](https://bookdown.org/rdpeng/rprogdatascience/getting-data-in-and-out-of-r.html)
 
-## Lab 1
+## Practice 1
 
-Download and run the two R scripts, then submit your code and output in D2L.
-The code is adapted from *R Programming for Data Science*.
+Download both scripts and run each numbered section in RStudio. Use an empty working folder for Part B.
 
-- [Lab1_1_datatypes.R](lab/Lab1_1_datatypes.R)
-- [Lab1_2_readwrite_data.R](lab/Lab1_2_readwrite_data.R)
-- [words.gz](lab/words.gz): the data file used in `Lab1_2_readwrite_data.R`
+- [Part A — Data types and R objects](practice/data_types.R)
+- [Part B — Reading and writing data](practice/read_write_data.R)
 
-## Homework 1
-
-The instructions and the submission folder are in D2L.
+Follow the Practice 1 instructions in D2L to select the code and results to submit.
