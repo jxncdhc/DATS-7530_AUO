@@ -1,8 +1,5 @@
 # DATS 7530: Computing for Data Science
 
-Course materials for **DATS 7530 Computing for Data Science** (Augusta University Online).
-Instructor: Haocheng Ding, Department of Biostatistics, Data Science, and Epidemiology, Augusta University.
-
 Select a module number or title to view its lecture slides.
 
 ## Modules
